@@ -1,4 +1,4 @@
-# HTTP Lab
+
 ## Product Requirements Document (PRD)
 
 **Project:** HTTP Lab — A Mini HTTP/1.1 Server & Request Inspector  
